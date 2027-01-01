@@ -1,0 +1,5 @@
+experiment,test,n_tests,raw_sig,bh_sig,bonferroni_sig,p_min,p_median,p_max,effect_median,effect_min,effect_max,effect_type,n_pairs_min,n_pairs_max
+in-domain,mcnemar,36,25,25,18,0.0,0.000365,0.94242,-0.0007880000000000001,-0.042645,0.020665,paired_accuracy_diff,5323,69937
+LODO-mcnemar,mcnemar,225,161,150,105,0.0,0.00048,1.0,-0.009872,-0.037771,0.045465,paired_accuracy_diff,1059,13979
+LODO-fewshot,wilcoxon,48,0,0,0,0.0625,0.0625,1.0,0.0118095,-0.002184,0.106775,mean_delta_macro_f1,5,5
+ALL,mixed,309,186,175,123,0.0,0.01166,1.0,,,,mixed,5,69937

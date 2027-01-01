@@ -1,0 +1,17 @@
+{
+  "digikala": {
+    "n_unique": 62905,
+    "n_dropped": 405,
+    "n_remaining": 62500
+  },
+  "snappfood": {
+    "n_unique": 69937,
+    "n_dropped": 303,
+    "n_remaining": 69634
+  },
+  "deepsentipers": {
+    "n_unique": 5323,
+    "n_dropped": 52,
+    "n_remaining": 5271
+  }
+}

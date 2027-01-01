@@ -1,0 +1,32 @@
+{
+  "deepsentipers": {
+    "n_test": 1065,
+    "max_len": 48,
+    "truncated_gt_max_len": 105,
+    "trunc_rate": 0.09859154929577464,
+    "median_tokens": 24.0,
+    "p95_tokens": 64.0,
+    "max_tokens": 237,
+    "tokenizer": "AlbertTokenizerFast"
+  },
+  "snappfood": {
+    "n_test": 3000,
+    "max_len": 48,
+    "truncated_gt_max_len": 274,
+    "trunc_rate": 0.09133333333333334,
+    "median_tokens": 19.0,
+    "p95_tokens": 62.0,
+    "max_tokens": 225,
+    "tokenizer": "AlbertTokenizerFast"
+  },
+  "digikala": {
+    "n_test": 3000,
+    "max_len": 48,
+    "truncated_gt_max_len": 532,
+    "trunc_rate": 0.17733333333333334,
+    "median_tokens": 23.0,
+    "p95_tokens": 83.0,
+    "max_tokens": 778,
+    "tokenizer": "AlbertTokenizerFast"
+  }
+}

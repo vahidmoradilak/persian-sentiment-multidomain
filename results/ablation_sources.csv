@@ -1,0 +1,13 @@
+target,source,features,n_source,n_test,accuracy,macro_f1,mcc
+digikala,snappfood,word,69847,62905,0.7267,0.491,0.4534
+digikala,snappfood,char,69847,62905,0.7099,0.4778,0.4196
+digikala,deepsentipers,word,5264,62905,0.6496,0.5031,0.3535
+digikala,deepsentipers,char,5264,62905,0.6489,0.4954,0.3374
+snappfood,digikala,word,62854,69891,0.7539,0.7679,0.5285
+snappfood,digikala,char,62854,69891,0.7287,0.7404,0.4803
+snappfood,deepsentipers,word,5292,69891,0.4824,0.5272,0.2333
+snappfood,deepsentipers,char,5292,69891,0.4887,0.5401,0.2345
+deepsentipers,digikala,word,62872,5292,0.5176,0.4235,0.2375
+deepsentipers,digikala,char,62872,5292,0.4991,0.3997,0.2136
+deepsentipers,snappfood,word,69891,5292,0.366,0.2718,0.1178
+deepsentipers,snappfood,char,69891,5292,0.3777,0.2731,0.1045

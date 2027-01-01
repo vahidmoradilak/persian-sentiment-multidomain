@@ -1,0 +1,15 @@
+# Tested with Python 3.13.0 on CPU-only Windows.
+# For a CPU-only PyTorch wheel on Linux, install torch first:
+#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.2.6
+pandas==2.3.0
+scipy==1.16.2
+scikit-learn==1.7.2
+matplotlib==3.10.7
+hazm==0.12.1
+gensim==4.4.0
+torch==2.8.0
+transformers==4.57.0
+arabic-reshaper==3.1.0
+python-bidi==0.6.12
+xlrd>=2.0.1

@@ -1,0 +1,907 @@
+{
+  "snappfood": {
+    "n_train": 55949,
+    "n_test": 13988,
+    "probe_size": 3000,
+    "occlusion": {
+      "negation": {
+        "n_affected": 1159,
+        "changed_predictions": 101,
+        "acc_before": 0.8274374460742019,
+        "acc_after": 0.8058671268334772,
+        "fixed": 38,
+        "broken": 63,
+        "per_class": {
+          "negative": {
+            "support": 751,
+            "acc_before": 0.8575233022636485,
+            "acc_after": 0.8042609853528628,
+            "changed": 62,
+            "fixed": 11,
+            "broken": 51
+          },
+          "positive": {
+            "support": 408,
+            "acc_before": 0.7720588235294118,
+            "acc_after": 0.8088235294117647,
+            "changed": 39,
+            "fixed": 27,
+            "broken": 12
+          }
+        },
+        "prediction_transition": {
+          "negative": {
+            "negative->positive": 51,
+            "positive->negative": 11
+          },
+          "positive": {
+            "negative->positive": 27,
+            "positive->negative": 12
+          }
+        },
+        "marker_frequency_probe": {
+          "نه": 55,
+          "نیست": 72,
+          "نبود": 261,
+          "نیستم": 6,
+          "نیستیم": 0,
+          "ندار": 0,
+          "نداره": 29,
+          "ندارم": 7,
+          "نمی": 127,
+          "نخواه": 0,
+          "نکنید": 7,
+          "نکن": 1,
+          "بدون": 65,
+          "بی": 140,
+          "قابل قبول نیست": 1,
+          "اصلا": 267,
+          "اصلاً": 0,
+          "اما": 166,
+          "ولی": 439,
+          "هرچند": 2
+        },
+        "marker_frequency_affected": {
+          "نه": 55,
+          "نیست": 72,
+          "نبود": 261,
+          "نیستم": 6,
+          "نیستیم": 0,
+          "ندار": 0,
+          "نداره": 29,
+          "ندارم": 7,
+          "نمی": 127,
+          "نخواه": 0,
+          "نکنید": 7,
+          "نکن": 1,
+          "بدون": 65,
+          "بی": 140,
+          "قابل قبول نیست": 1,
+          "اصلا": 267,
+          "اصلاً": 0,
+          "اما": 166,
+          "ولی": 439,
+          "هرچند": 2
+        },
+        "examples": {
+          "negative": {
+            "correct_to_wrong": {
+              "text": "برنج اصلا خوب نبود",
+              "deleted_text": "برنج خوب",
+              "y_true": "negative",
+              "pred_before": "negative",
+              "pred_after": "positive",
+              "conf_before": 1.166,
+              "conf_after": 0.572,
+              "markers": [
+                "نبود",
+                "اصلا"
+              ]
+            },
+            "wrong_to_correct": {
+              "text": "بد نبود ولی افت کیفیت دارین",
+              "deleted_text": "بد افت کیفیت دارین",
+              "y_true": "negative",
+              "pred_before": "positive",
+              "pred_after": "negative",
+              "conf_before": 0.242,
+              "conf_after": 1.154,
+              "markers": [
+                "نبود",
+                "ولی"
+              ]
+            },
+            "changed_still_wrong": null,
+            "correct_unchanged": {
+              "text": "سرد و بی مزه بود",
+              "deleted_text": "سرد و مزه بود",
+              "y_true": "negative",
+              "pred_before": "negative",
+              "pred_after": "negative",
+              "conf_before": 1.205,
+              "conf_after": 0.497,
+              "markers": [
+                "بی"
+              ]
+            },
+            "wrong_unchanged": null
+          },
+          "positive": {
+            "correct_to_wrong": {
+              "text": "بد نبود ولی مثل اکبر جوجه اصل نبود.",
+              "deleted_text": "بد مثل اکبر جوجه اصل نبود.",
+              "y_true": "positive",
+              "pred_before": "positive",
+              "pred_after": "negative",
+              "conf_before": 0.093,
+              "conf_after": 0.777,
+              "markers": [
+                "نبود",
+                "ولی"
+              ]
+            },
+            "wrong_to_correct": {
+              "text": "برگر زیاد خوب نبود",
+              "deleted_text": "برگر زیاد خوب",
+              "y_true": "positive",
+              "pred_before": "negative",
+              "pred_after": "positive",
+              "conf_before": 0.083,
+              "conf_after": 1.154,
+              "markers": [
+                "نبود"
+              ]
+            },
+            "changed_still_wrong": null,
+            "correct_unchanged": {
+              "text": "خوب بود بد نبود",
+              "deleted_text": "خوب بود بد",
+              "y_true": "positive",
+              "pred_before": "positive",
+              "pred_after": "positive",
+              "conf_before": 1.658,
+              "conf_after": 0.488,
+              "markers": [
+                "نبود"
+              ]
+            },
+            "wrong_unchanged": null
+          }
+        },
+        "full_test_by_group": {
+          "n_negated": 5264,
+          "n_other": 8724,
+          "acc_negated": 0.8303571428571429,
+          "acc_other": 0.8663457129756992,
+          "per_class": {
+            "negative": {
+              "negated": {
+                "n": 3325,
+                "acc": 0.8818045112781955
+              },
+              "other": {
+                "n": 3672,
+                "acc": 0.8793572984749455
+              }
+            },
+            "positive": {
+              "negated": {
+                "n": 1939,
+                "acc": 0.742135121196493
+              },
+              "other": {
+                "n": 5052,
+                "acc": 0.8568883610451307
+              }
+            }
+          }
+        }
+      },
+      "intensifier": {
+        "n_affected": 1428,
+        "changed_predictions": 57,
+        "acc_before": 0.8886554621848739,
+        "acc_after": 0.876750700280112,
+        "fixed": 20,
+        "broken": 37,
+        "per_class": {
+          "negative": {
+            "support": 773,
+            "acc_before": 0.906856403622251,
+            "acc_after": 0.8745148771021992,
+            "changed": 37,
+            "fixed": 6,
+            "broken": 31
+          },
+          "positive": {
+            "support": 655,
+            "acc_before": 0.867175572519084,
+            "acc_after": 0.8793893129770992,
+            "changed": 20,
+            "fixed": 14,
+            "broken": 6
+          }
+        },
+        "prediction_transition": {
+          "negative": {
+            "negative->positive": 31,
+            "positive->negative": 6
+          },
+          "positive": {
+            "negative->positive": 14,
+            "positive->negative": 6
+          }
+        }
+      },
+      "emoji": {
+        "n_affected": 0
+      }
+    }
+  },
+  "digikala": {
+    "n_train": 50324,
+    "n_test": 12581,
+    "probe_size": 3000,
+    "occlusion": {
+      "negation": {
+        "n_affected": 1278,
+        "changed_predictions": 191,
+        "acc_before": 0.730829420970266,
+        "acc_after": 0.6807511737089202,
+        "fixed": 49,
+        "broken": 113,
+        "per_class": {
+          "negative": {
+            "support": 524,
+            "acc_before": 0.8320610687022901,
+            "acc_after": 0.6583969465648855,
+            "changed": 111,
+            "fixed": 7,
+            "broken": 98
+          },
+          "neutral": {
+            "support": 168,
+            "acc_before": 0.11904761904761904,
+            "acc_after": 0.05952380952380952,
+            "changed": 30,
+            "fixed": 0,
+            "broken": 10
+          },
+          "positive": {
+            "support": 586,
+            "acc_before": 0.8156996587030717,
+            "acc_after": 0.878839590443686,
+            "changed": 50,
+            "fixed": 42,
+            "broken": 5
+          }
+        },
+        "prediction_transition": {
+          "negative": {
+            "negative->positive": 92,
+            "neutral->positive": 6,
+            "negative->neutral": 6,
+            "neutral->negative": 4,
+            "positive->negative": 3
+          },
+          "neutral": {
+            "negative->positive": 18,
+            "neutral->positive": 7,
+            "neutral->negative": 3,
+            "positive->negative": 2
+          },
+          "positive": {
+            "negative->positive": 24,
+            "neutral->positive": 18,
+            "positive->neutral": 3,
+            "positive->negative": 2,
+            "neutral->negative": 2,
+            "negative->neutral": 1
+          }
+        },
+        "marker_frequency_probe": {
+          "نه": 77,
+          "نیست": 255,
+          "نبود": 31,
+          "نیستم": 13,
+          "نیستیم": 0,
+          "ندار": 1,
+          "نداره": 197,
+          "ندارم": 21,
+          "نمی": 209,
+          "نخواه": 0,
+          "نکنید": 36,
+          "نکن": 3,
+          "بدون": 58,
+          "بی": 124,
+          "قابل قبول نیست": 1,
+          "اصلا": 295,
+          "اصلاً": 0,
+          "اما": 170,
+          "ولی": 468,
+          "هرچند": 3
+        },
+        "marker_frequency_affected": {
+          "نه": 77,
+          "نیست": 255,
+          "نبود": 31,
+          "نیستم": 13,
+          "نیستیم": 0,
+          "ندار": 1,
+          "نداره": 197,
+          "ندارم": 21,
+          "نمی": 209,
+          "نخواه": 0,
+          "نکنید": 36,
+          "نکن": 3,
+          "بدون": 58,
+          "بی": 124,
+          "قابل قبول نیست": 1,
+          "اصلا": 295,
+          "اصلاً": 0,
+          "اما": 170,
+          "ولی": 468,
+          "هرچند": 3
+        },
+        "examples": {
+          "negative": {
+            "correct_to_wrong": {
+              "text": "مخمل نیست",
+              "deleted_text": "مخمل",
+              "y_true": "negative",
+              "pred_before": "negative",
+              "pred_after": "positive",
+              "conf_before": 0.39,
+              "conf_after": 0.055,
+              "markers": [
+                "نیست"
+              ]
+            },
+            "wrong_to_correct": {
+              "text": "من اینو از دیجی نخریدم ولی باید اینو بگم نخرید از دستتون رفته",
+              "deleted_text": "من اینو از دیجی نخریدم باید اینو بگم نخرید از دستتون رفته",
+              "y_true": "negative",
+              "pred_before": "positive",
+              "pred_after": "negative",
+              "conf_before": -0.089,
+              "conf_after": -0.056,
+              "markers": [
+                "ولی"
+              ]
+            },
+            "changed_still_wrong": {
+              "text": "ابعادش از اونی که توی عکس بود بزرگتره ظرافت نداره",
+              "deleted_text": "ابعادش از اونی که توی عکس بود بزرگتره ظرافت",
+              "y_true": "negative",
+              "pred_before": "neutral",
+              "pred_after": "positive",
+              "conf_before": -0.242,
+              "conf_after": 0.002,
+              "markers": [
+                "نداره"
+              ]
+            },
+            "correct_unchanged": {
+              "text": "بی کیفیت همین",
+              "deleted_text": "کیفیت همین",
+              "y_true": "negative",
+              "pred_before": "negative",
+              "pred_after": "negative",
+              "conf_before": 1.423,
+              "conf_after": 0.123,
+              "markers": [
+                "بی"
+              ]
+            },
+            "wrong_unchanged": null
+          },
+          "neutral": {
+            "correct_to_wrong": {
+              "text": "بد نیست",
+              "deleted_text": "بد",
+              "y_true": "neutral",
+              "pred_before": "neutral",
+              "pred_after": "negative",
+              "conf_before": 0.491,
+              "conf_after": 0.977,
+              "markers": [
+                "نیست"
+              ]
+            },
+            "wrong_to_correct": null,
+            "changed_still_wrong": {
+              "text": "کیفیتش مناسبه ولی اصل چرم نیست",
+              "deleted_text": "کیفیتش مناسبه اصل چرم",
+              "y_true": "neutral",
+              "pred_before": "negative",
+              "pred_after": "positive",
+              "conf_before": -0.118,
+              "conf_after": 0.84,
+              "markers": [
+                "نیست",
+                "ولی"
+              ]
+            },
+            "correct_unchanged": {
+              "text": "به عنوان مثال شماره ۴۵ در اصلا شماره ۴۲",
+              "deleted_text": "به عنوان مثال شماره ۴۵ در شماره ۴۲",
+              "y_true": "neutral",
+              "pred_before": "neutral",
+              "pred_after": "neutral",
+              "conf_before": -0.233,
+              "conf_after": 0.008,
+              "markers": [
+                "اصلا"
+              ]
+            },
+            "wrong_unchanged": null
+          },
+          "positive": {
+            "correct_to_wrong": {
+              "text": "توپی بدون تعادل و قابلیت بازی",
+              "deleted_text": "توپی تعادل و قابلیت بازی",
+              "y_true": "positive",
+              "pred_before": "positive",
+              "pred_after": "negative",
+              "conf_before": -0.09,
+              "conf_after": -0.101,
+              "markers": [
+                "بدون"
+              ]
+            },
+            "wrong_to_correct": {
+              "text": "از هر لحاظ بی کیفیت",
+              "deleted_text": "از هر لحاظ کیفیت",
+              "y_true": "positive",
+              "pred_before": "negative",
+              "pred_after": "positive",
+              "conf_before": 0.312,
+              "conf_after": 0.703,
+              "markers": [
+                "بی"
+              ]
+            },
+            "changed_still_wrong": {
+              "text": "نسبت به قیمت شگفت انگیز بد نیست",
+              "deleted_text": "نسبت به قیمت شگفت انگیز بد",
+              "y_true": "positive",
+              "pred_before": "neutral",
+              "pred_after": "negative",
+              "conf_before": -0.151,
+              "conf_after": -0.273,
+              "markers": [
+                "نیست"
+              ]
+            },
+            "correct_unchanged": {
+              "text": "نقدی ندارم عالیه",
+              "deleted_text": "نقدی عالیه",
+              "y_true": "positive",
+              "pred_before": "positive",
+              "pred_after": "positive",
+              "conf_before": 0.771,
+              "conf_after": 1.873,
+              "markers": [
+                "ندارم"
+              ]
+            },
+            "wrong_unchanged": null
+          }
+        },
+        "full_test_by_group": {
+          "n_negated": 5384,
+          "n_other": 7197,
+          "acc_negated": 0.7243684992570579,
+          "acc_other": 0.842434347644852,
+          "per_class": {
+            "negative": {
+              "negated": {
+                "n": 2211,
+                "acc": 0.8145635459068294
+              },
+              "other": {
+                "n": 1311,
+                "acc": 0.7017543859649122
+              }
+            },
+            "neutral": {
+              "negated": {
+                "n": 676,
+                "acc": 0.11834319526627218
+              },
+              "other": {
+                "n": 577,
+                "acc": 0.1369150779896014
+              }
+            },
+            "positive": {
+              "negated": {
+                "n": 2497,
+                "acc": 0.8085702843412095
+              },
+              "other": {
+                "n": 5309,
+                "acc": 0.9538519495196836
+              }
+            }
+          }
+        }
+      },
+      "intensifier": {
+        "n_affected": 1546,
+        "changed_predictions": 56,
+        "acc_before": 0.8395860284605433,
+        "acc_after": 0.8298835705045278,
+        "fixed": 16,
+        "broken": 31,
+        "per_class": {
+          "negative": {
+            "support": 452,
+            "acc_before": 0.8119469026548672,
+            "acc_after": 0.7986725663716814,
+            "changed": 26,
+            "fixed": 9,
+            "broken": 15
+          },
+          "neutral": {
+            "support": 101,
+            "acc_before": 0.0891089108910891,
+            "acc_after": 0.06930693069306931,
+            "changed": 7,
+            "fixed": 1,
+            "broken": 3
+          },
+          "positive": {
+            "support": 993,
+            "acc_before": 0.9284994964753273,
+            "acc_after": 0.9214501510574018,
+            "changed": 23,
+            "fixed": 6,
+            "broken": 13
+          }
+        },
+        "prediction_transition": {
+          "negative": {
+            "negative->positive": 10,
+            "positive->negative": 8,
+            "negative->neutral": 5,
+            "positive->neutral": 2,
+            "neutral->negative": 1
+          },
+          "neutral": {
+            "neutral->positive": 3,
+            "negative->positive": 2,
+            "positive->neutral": 1,
+            "positive->negative": 1
+          },
+          "positive": {
+            "positive->neutral": 8,
+            "positive->negative": 5,
+            "negative->positive": 4,
+            "negative->neutral": 3,
+            "neutral->positive": 2,
+            "neutral->negative": 1
+          }
+        }
+      },
+      "emoji": {
+        "n_affected": 0
+      }
+    }
+  },
+  "deepsentipers": {
+    "n_train": 4258,
+    "n_test": 1065,
+    "probe_size": 1065,
+    "occlusion": {
+      "negation": {
+        "n_affected": 263,
+        "changed_predictions": 22,
+        "acc_before": 0.6273764258555133,
+        "acc_after": 0.6197718631178707,
+        "fixed": 9,
+        "broken": 11,
+        "per_class": {
+          "negative": {
+            "support": 53,
+            "acc_before": 0.2830188679245283,
+            "acc_after": 0.18867924528301888,
+            "changed": 5,
+            "fixed": 0,
+            "broken": 5
+          },
+          "neutral": {
+            "support": 95,
+            "acc_before": 0.7052631578947368,
+            "acc_after": 0.6947368421052632,
+            "changed": 7,
+            "fixed": 2,
+            "broken": 3
+          },
+          "positive": {
+            "support": 115,
+            "acc_before": 0.7217391304347827,
+            "acc_after": 0.7565217391304347,
+            "changed": 10,
+            "fixed": 7,
+            "broken": 3
+          }
+        },
+        "prediction_transition": {
+          "negative": {
+            "negative->positive": 4,
+            "negative->neutral": 1
+          },
+          "neutral": {
+            "neutral->positive": 3,
+            "negative->neutral": 2,
+            "negative->positive": 2
+          },
+          "positive": {
+            "neutral->positive": 4,
+            "positive->neutral": 3,
+            "negative->positive": 3
+          }
+        },
+        "marker_frequency_probe": {
+          "نه": 14,
+          "نیست": 38,
+          "نبود": 10,
+          "نیستم": 1,
+          "نیستیم": 1,
+          "ندار": 0,
+          "نداره": 15,
+          "ندارم": 1,
+          "نمی": 39,
+          "نخواه": 0,
+          "نکنید": 8,
+          "نکن": 0,
+          "بدون": 17,
+          "بی": 11,
+          "قابل قبول نیست": 0,
+          "اصلا": 25,
+          "اصلاً": 0,
+          "اما": 72,
+          "ولی": 87,
+          "هرچند": 4
+        },
+        "marker_frequency_affected": {
+          "نه": 14,
+          "نیست": 38,
+          "نبود": 10,
+          "نیستم": 1,
+          "نیستیم": 1,
+          "ندار": 0,
+          "نداره": 15,
+          "ندارم": 1,
+          "نمی": 39,
+          "نخواه": 0,
+          "نکنید": 8,
+          "نکن": 0,
+          "بدون": 17,
+          "بی": 11,
+          "قابل قبول نیست": 0,
+          "اصلا": 25,
+          "اصلاً": 0,
+          "اما": 72,
+          "ولی": 87,
+          "هرچند": 4
+        },
+        "examples": {
+          "negative": {
+            "correct_to_wrong": {
+              "text": "به نظرم با این امکانات به صرفه نیست",
+              "deleted_text": "به نظرم با این امکانات به صرفه",
+              "y_true": "negative",
+              "pred_before": "negative",
+              "pred_after": "positive",
+              "conf_before": -0.13,
+              "conf_after": -0.028,
+              "markers": [
+                "نیست"
+              ]
+            },
+            "wrong_to_correct": null,
+            "changed_still_wrong": null,
+            "correct_unchanged": {
+              "text": "ولی در صورت استفاده از اهنگ و موسیقی متاسفانه شارژش زود تمام می شود.",
+              "deleted_text": "در صورت استفاده از اهنگ و موسیقی متاسفانه شارژش زود تمام می شود.",
+              "y_true": "negative",
+              "pred_before": "negative",
+              "pred_after": "negative",
+              "conf_before": 0.111,
+              "conf_after": 0.134,
+              "markers": [
+                "ولی"
+              ]
+            },
+            "wrong_unchanged": null
+          },
+          "neutral": {
+            "correct_to_wrong": {
+              "text": "و اما جزئیات.",
+              "deleted_text": "و جزئیات.",
+              "y_true": "neutral",
+              "pred_before": "neutral",
+              "pred_after": "positive",
+              "conf_before": 0.019,
+              "conf_after": -0.216,
+              "markers": [
+                "اما"
+              ]
+            },
+            "wrong_to_correct": {
+              "text": "ولی در نظر داشته باشید که با رزولوشن پیشفرض ۱۵۰ dpi، سرعت اسکن به بیش از ۴ صفحه در دقیقه نمی رسد.",
+              "deleted_text": "در نظر داشته باشید که با رزولوشن پیشفرض ۱۵۰ dpi، سرعت اسکن به بیش از ۴ صفحه در دقیقه رسد.",
+              "y_true": "neutral",
+              "pred_before": "negative",
+              "pred_after": "neutral",
+              "conf_before": -0.223,
+              "conf_after": -0.298,
+              "markers": [
+                "نمی",
+                "ولی"
+              ]
+            },
+            "changed_still_wrong": {
+              "text": "ضمنا انتخاب لقب شاهکار یا اعجاب انگیز برای ایفون زیاد جالب نیست چراکه کمتر از این هم انتظار نمیره.",
+              "deleted_text": "ضمنا انتخاب لقب شاهکار یا اعجاب انگیز برای ایفون زیاد جالب چراکه کمتر از این هم انتظار نمیره.",
+              "y_true": "neutral",
+              "pred_before": "negative",
+              "pred_after": "positive",
+              "conf_before": -0.178,
+              "conf_after": -0.004,
+              "markers": [
+                "نیست"
+              ]
+            },
+            "correct_unchanged": {
+              "text": "نه خیرباتری این گوشی هم ۱۷۵۰ میلی امپرشده.",
+              "deleted_text": "خیرباتری این گوشی هم ۱۷۵۰ میلی امپرشده.",
+              "y_true": "neutral",
+              "pred_before": "neutral",
+              "pred_after": "neutral",
+              "conf_before": 0.339,
+              "conf_after": 0.113,
+              "markers": [
+                "نه"
+              ]
+            },
+            "wrong_unchanged": null
+          },
+          "positive": {
+            "correct_to_wrong": {
+              "text": "اپل در گرافیک و پردازنده بی رقیبه.",
+              "deleted_text": "اپل در گرافیک و پردازنده رقیبه.",
+              "y_true": "positive",
+              "pred_before": "positive",
+              "pred_after": "neutral",
+              "conf_before": 0.115,
+              "conf_after": -0.072,
+              "markers": [
+                "بی"
+              ]
+            },
+            "wrong_to_correct": {
+              "text": "نه خیلی سنگین و نه خیلی سبک.",
+              "deleted_text": "خیلی سنگین و خیلی سبک.",
+              "y_true": "positive",
+              "pred_before": "neutral",
+              "pred_after": "positive",
+              "conf_before": -0.071,
+              "conf_after": 0.02,
+              "markers": [
+                "نه"
+              ]
+            },
+            "changed_still_wrong": null,
+            "correct_unchanged": {
+              "text": "این لپ تاپ حرف نداره",
+              "deleted_text": "این لپ تاپ حرف",
+              "y_true": "positive",
+              "pred_before": "positive",
+              "pred_after": "positive",
+              "conf_before": 1.164,
+              "conf_after": 0.663,
+              "markers": [
+                "نداره"
+              ]
+            },
+            "wrong_unchanged": null
+          }
+        },
+        "full_test_by_group": {
+          "n_negated": 263,
+          "n_other": 802,
+          "acc_negated": 0.6273764258555133,
+          "acc_other": 0.7418952618453866,
+          "per_class": {
+            "negative": {
+              "negated": {
+                "n": 53,
+                "acc": 0.2830188679245283
+              },
+              "other": {
+                "n": 54,
+                "acc": 0.12962962962962962
+              }
+            },
+            "neutral": {
+              "negated": {
+                "n": 95,
+                "acc": 0.7052631578947368
+              },
+              "other": {
+                "n": 358,
+                "acc": 0.7541899441340782
+              }
+            },
+            "positive": {
+              "negated": {
+                "n": 115,
+                "acc": 0.7217391304347827
+              },
+              "other": {
+                "n": 390,
+                "acc": 0.8153846153846154
+              }
+            }
+          }
+        }
+      },
+      "intensifier": {
+        "n_affected": 312,
+        "changed_predictions": 54,
+        "acc_before": 0.75,
+        "acc_after": 0.6730769230769231,
+        "fixed": 12,
+        "broken": 36,
+        "per_class": {
+          "negative": {
+            "support": 32,
+            "acc_before": 0.1875,
+            "acc_after": 0.15625,
+            "changed": 8,
+            "fixed": 1,
+            "broken": 2
+          },
+          "neutral": {
+            "support": 45,
+            "acc_before": 0.4444444444444444,
+            "acc_after": 0.6888888888888889,
+            "changed": 11,
+            "fixed": 11,
+            "broken": 0
+          },
+          "positive": {
+            "support": 235,
+            "acc_before": 0.8851063829787233,
+            "acc_after": 0.7404255319148936,
+            "changed": 35,
+            "fixed": 0,
+            "broken": 34
+          }
+        },
+        "prediction_transition": {
+          "negative": {
+            "positive->neutral": 5,
+            "negative->positive": 2,
+            "neutral->negative": 1
+          },
+          "neutral": {
+            "positive->neutral": 9,
+            "negative->neutral": 2
+          },
+          "positive": {
+            "positive->neutral": 33,
+            "negative->neutral": 1,
+            "positive->negative": 1
+          }
+        }
+      },
+      "emoji": {
+        "n_affected": 0
+      }
+    }
+  }
+}

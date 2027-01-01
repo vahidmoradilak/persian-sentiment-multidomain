@@ -1,0 +1,10 @@
+domain,surface,n_train,n_test,accuracy,macro_f1,mcc,fit_s,albert_accuracy,albert_macro_f1,delta_f1_albert_minus_surface,mcnemar_b,mcnemar_c,mcnemar_p
+deepsentipers,LogReg-char+word,3832,1065,0.7305,0.6394,0.525,1.49,0.7239,0.6734,0.0339,140.0,133.0,0.716575
+deepsentipers,SVC-char+word,3832,1065,0.7333,0.651,0.5315,0.39,,,,,,
+deepsentipers,SVC-word,3832,1065,0.7155,0.6206,0.4972,0.45,,,,,,
+snappfood,LogReg-char+word,5400,3000,0.8407,0.8406,0.6817,0.23,0.8543,0.8539,0.0133,143.0,184.0,0.026814
+snappfood,SVC-char+word,5400,3000,0.828,0.828,0.656,0.18,,,,,,
+snappfood,SVC-word,5400,3000,0.8337,0.8336,0.6676,0.44,,,,,,
+digikala,LogReg-char+word,5400,3000,0.7687,0.5591,0.5344,1.72,0.7117,0.574,0.0149,365.0,194.0,0.0
+digikala,SVC-char+word,5400,3000,0.7567,0.5484,0.5134,0.56,,,,,,
+digikala,SVC-word,5400,3000,0.7667,0.5478,0.5272,0.78,,,,,,

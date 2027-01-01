@@ -1,0 +1,17 @@
+{
+  "shots": [
+    0,
+    5,
+    25,
+    100,
+    500
+  ],
+  "repeats": 5,
+  "keep_cross_dups": false,
+  "domains": [
+    "digikala",
+    "snappfood",
+    "deepsentipers"
+  ],
+  "seed": 42
+}

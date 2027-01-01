@@ -1,0 +1,11 @@
+{
+  "folds": 5,
+  "seeds": 3,
+  "domains": [
+    "digikala",
+    "snappfood",
+    "deepsentipers"
+  ],
+  "drop_near_dup": false,
+  "seed": 42
+}

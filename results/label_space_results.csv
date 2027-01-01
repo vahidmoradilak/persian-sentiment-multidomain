@@ -1,0 +1,6 @@
+domain,task,model,n,accuracy,acc_std,macro_f1,f1_std,mcc
+deepsentipers,binary_excl,SVC-word,3057,0.8675,0.0009,0.7052,0.0033,0.4595
+deepsentipers,binary_pos_vs_rest,SVC-word,5323,0.7725,0.004,0.7714,0.004,0.5434
+digikala,binary_excl,SVC-word,56639,0.8806,0.0009,0.8583,0.0011,0.7174
+digikala,binary_pos_vs_rest,SVC-word,62905,0.8324,0.001,0.8206,0.001,0.6417
+snappfood,binary_excl,SVC-word,69937,0.8531,0.0005,0.853,0.0005,0.7077

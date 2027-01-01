@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or the benchmark, please cite it using these metadata."
+type: software
+title: "Label-space harmonisation and multi-domain evaluation in Persian sentiment analysis: an empirical framework with leakage control, cross-domain transfer and a few-shot curve"
+version: 1.0.0
+date-released: "2027-01-01"
+repository-code: "https://github.com/vahidmoradilak/persian-sentiment-multidomain"
+license: MIT
+authors:
+  - family-names: Moradi
+    given-names: Vahid
+    email: moradilak@ihu.ac.ir
+    affiliation: "Imam Hossein University, Tehran, Iran"
+  - family-names: Javadzadeh
+    given-names: Mohammad Ali
+    email: javadzade@ihu.ac.ir
+    affiliation: "Imam Hossein University, Tehran, Iran"
+  - family-names: Zhaleh Karimi
+    given-names: Ali
+    email: azhkarimi@ihu.ac.ir
+    affiliation: "Imam Hossein University, Tehran, Iran"
+contact:
+  - family-names: Moradi
+    given-names: Vahid
+    email: moradilak@ihu.ac.ir
+keywords:
+  - Persian sentiment analysis
+  - cross-domain transfer
+  - leave-one-domain-out
+  - heterogeneous label schemes
+  - few-shot learning
+  - data leakage
+  - reproducibility

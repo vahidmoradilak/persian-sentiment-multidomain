@@ -1,0 +1,91 @@
+config,fold,features,val_macro_f1
+full (default),0,word,0.5755
+full (default),0,char,0.59954
+full (default),1,word,0.60892
+full (default),1,char,0.61769
+full (default),2,word,0.6214
+full (default),2,char,0.62653
+full (default),3,word,0.59301
+full (default),3,char,0.64483
+full (default),4,word,0.59012
+full (default),4,char,0.60894
+no-hazm-normaliser,0,word,0.57167
+no-hazm-normaliser,0,char,0.59736
+no-hazm-normaliser,1,word,0.60642
+no-hazm-normaliser,1,char,0.61525
+no-hazm-normaliser,2,word,0.62008
+no-hazm-normaliser,2,char,0.62253
+no-hazm-normaliser,3,word,0.59412
+no-hazm-normaliser,3,char,0.62211
+no-hazm-normaliser,4,word,0.59216
+no-hazm-normaliser,4,char,0.59228
+no-arabic-chars,0,word,0.56944
+no-arabic-chars,0,char,0.59648
+no-arabic-chars,1,word,0.61215
+no-arabic-chars,1,char,0.63037
+no-arabic-chars,2,word,0.62141
+no-arabic-chars,2,char,0.62254
+no-arabic-chars,3,word,0.58912
+no-arabic-chars,3,char,0.63295
+no-arabic-chars,4,word,0.58643
+no-arabic-chars,4,char,0.5976
+no-diacritics,0,word,0.5755
+no-diacritics,0,char,0.59954
+no-diacritics,1,word,0.60892
+no-diacritics,1,char,0.61769
+no-diacritics,2,word,0.6214
+no-diacritics,2,char,0.62653
+no-diacritics,3,word,0.59301
+no-diacritics,3,char,0.64483
+no-diacritics,4,word,0.59012
+no-diacritics,4,char,0.60894
+no-digits,0,word,0.5755
+no-digits,0,char,0.59954
+no-digits,1,word,0.60892
+no-digits,1,char,0.61769
+no-digits,2,word,0.6214
+no-digits,2,char,0.62653
+no-digits,3,word,0.59301
+no-digits,3,char,0.64483
+no-digits,4,word,0.59012
+no-digits,4,char,0.60894
+with-stopwords,0,word,0.58495
+with-stopwords,0,char,0.59653
+with-stopwords,1,word,0.60419
+with-stopwords,1,char,0.6281
+with-stopwords,2,word,0.61683
+with-stopwords,2,char,0.61377
+with-stopwords,3,word,0.6112
+with-stopwords,3,char,0.61941
+with-stopwords,4,word,0.58416
+with-stopwords,4,char,0.60922
+keep-emoji,0,word,0.5755
+keep-emoji,0,char,0.59954
+keep-emoji,1,word,0.60892
+keep-emoji,1,char,0.61769
+keep-emoji,2,word,0.6214
+keep-emoji,2,char,0.62653
+keep-emoji,3,word,0.59301
+keep-emoji,3,char,0.64483
+keep-emoji,4,word,0.59012
+keep-emoji,4,char,0.60894
+no-repeat-collapse,0,word,0.57633
+no-repeat-collapse,0,char,0.60034
+no-repeat-collapse,1,word,0.61198
+no-repeat-collapse,1,char,0.6169
+no-repeat-collapse,2,word,0.62218
+no-repeat-collapse,2,char,0.62733
+no-repeat-collapse,3,word,0.59912
+no-repeat-collapse,3,char,0.64402
+no-repeat-collapse,4,word,0.59012
+no-repeat-collapse,4,char,0.60973
+no-url-tagging,0,word,0.5755
+no-url-tagging,0,char,0.59954
+no-url-tagging,1,word,0.60892
+no-url-tagging,1,char,0.61769
+no-url-tagging,2,word,0.6214
+no-url-tagging,2,char,0.62653
+no-url-tagging,3,word,0.59301
+no-url-tagging,3,char,0.64564
+no-url-tagging,4,word,0.59012
+no-url-tagging,4,char,0.60894

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "urls": true,
+    "mentions": true,
+    "digits": true,
+    "arabic_chars": true,
+    "diacritics": true,
+    "zwnj_to_space": true,
+    "emoji_keep": false,
+    "collapse_repeats": true,
+    "stopwords": false,
+    "min_len": 1
+  },
+  "total": 140927,
+  "exact_duplicates": 2839,
+  "label_conflicting_hashes": 139,
+  "near_duplicate_pairs": 71290,
+  "per_domain": {
+    "deepsentipers": {
+      "n": 5560,
+      "label_counts": {
+        "positive": 2610,
+        "neutral": 2409,
+        "negative": 541
+      },
+      "median_words": 19.0
+    },
+    "digikala": {
+      "n": 65368,
+      "label_counts": {
+        "positive": 40947,
+        "negative": 18072,
+        "neutral": 6349
+      },
+      "median_words": 17.0
+    },
+    "snappfood": {
+      "n": 69999,
+      "label_counts": {
+        "positive": 35000,
+        "negative": 34999
+      },
+      "median_words": 14.0
+    }
+  }
+}

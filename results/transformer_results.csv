@@ -1,0 +1,4 @@
+domain,model,n_train,n_val,n_test,max_len,epochs,accuracy,macro_f1,mcc,fit_s,seed
+deepsentipers,albert-fa-base-v2,3832,426,1065,48,2,0.7239,0.6734,0.5472,1826.2,42
+snappfood,albert-fa-base-v2,5400,600,3000,48,2,0.8543,0.8539,0.7119,2833.8,42
+digikala,albert-fa-base-v2,5400,600,3000,48,2,0.7117,0.574,0.4862,2355.1,42

@@ -1,0 +1,91 @@
+config,fold,features,test_macro_f1
+full (default),0,word,0.60583
+full (default),0,char,0.60844
+full (default),1,word,0.60578
+full (default),1,char,0.63397
+full (default),2,word,0.61558
+full (default),2,char,0.63782
+full (default),3,word,0.62411
+full (default),3,char,0.64219
+full (default),4,word,0.60592
+full (default),4,char,0.65307
+no-hazm-normaliser,0,word,0.60673
+no-hazm-normaliser,0,char,0.61877
+no-hazm-normaliser,1,word,0.60326
+no-hazm-normaliser,1,char,0.62853
+no-hazm-normaliser,2,word,0.61482
+no-hazm-normaliser,2,char,0.62287
+no-hazm-normaliser,3,word,0.61295
+no-hazm-normaliser,3,char,0.63161
+no-hazm-normaliser,4,word,0.60074
+no-hazm-normaliser,4,char,0.6443
+no-arabic-chars,0,word,0.60227
+no-arabic-chars,0,char,0.6134
+no-arabic-chars,1,word,0.60121
+no-arabic-chars,1,char,0.62888
+no-arabic-chars,2,word,0.61149
+no-arabic-chars,2,char,0.64547
+no-arabic-chars,3,word,0.62473
+no-arabic-chars,3,char,0.636
+no-arabic-chars,4,word,0.60596
+no-arabic-chars,4,char,0.64888
+no-diacritics,0,word,0.60583
+no-diacritics,0,char,0.60844
+no-diacritics,1,word,0.60578
+no-diacritics,1,char,0.63397
+no-diacritics,2,word,0.61558
+no-diacritics,2,char,0.63782
+no-diacritics,3,word,0.62411
+no-diacritics,3,char,0.64219
+no-diacritics,4,word,0.60592
+no-diacritics,4,char,0.65307
+no-digits,0,word,0.60583
+no-digits,0,char,0.60844
+no-digits,1,word,0.60578
+no-digits,1,char,0.63397
+no-digits,2,word,0.61558
+no-digits,2,char,0.63782
+no-digits,3,word,0.62411
+no-digits,3,char,0.64219
+no-digits,4,word,0.60592
+no-digits,4,char,0.65307
+with-stopwords,0,word,0.6206
+with-stopwords,0,char,0.60469
+with-stopwords,1,word,0.60258
+with-stopwords,1,char,0.63571
+with-stopwords,2,word,0.60995
+with-stopwords,2,char,0.64183
+with-stopwords,3,word,0.62083
+with-stopwords,3,char,0.62355
+with-stopwords,4,word,0.61085
+with-stopwords,4,char,0.63721
+keep-emoji,0,word,0.60583
+keep-emoji,0,char,0.60844
+keep-emoji,1,word,0.60578
+keep-emoji,1,char,0.63397
+keep-emoji,2,word,0.61558
+keep-emoji,2,char,0.63782
+keep-emoji,3,word,0.62411
+keep-emoji,3,char,0.64219
+keep-emoji,4,word,0.60592
+keep-emoji,4,char,0.65307
+no-repeat-collapse,0,word,0.60522
+no-repeat-collapse,0,char,0.60779
+no-repeat-collapse,1,word,0.60527
+no-repeat-collapse,1,char,0.63397
+no-repeat-collapse,2,word,0.61754
+no-repeat-collapse,2,char,0.6372
+no-repeat-collapse,3,word,0.62411
+no-repeat-collapse,3,char,0.63815
+no-repeat-collapse,4,word,0.60526
+no-repeat-collapse,4,char,0.65307
+no-url-tagging,0,word,0.60583
+no-url-tagging,0,char,0.60844
+no-url-tagging,1,word,0.60644
+no-url-tagging,1,char,0.63397
+no-url-tagging,2,word,0.61558
+no-url-tagging,2,char,0.63782
+no-url-tagging,3,word,0.62411
+no-url-tagging,3,char,0.64219
+no-url-tagging,4,word,0.60592
+no-url-tagging,4,char,0.65307

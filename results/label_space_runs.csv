@@ -1,0 +1,16 @@
+domain,task,model,n,seed,accuracy,macro_f1,mcc
+snappfood,binary_excl,SVC-word,69937,0,0.8532,0.8531,0.7078
+snappfood,binary_excl,SVC-word,69937,1,0.8536,0.8535,0.7087
+snappfood,binary_excl,SVC-word,69937,2,0.8526,0.8525,0.7065
+digikala,binary_excl,SVC-word,56639,0,0.8813,0.8592,0.7191
+digikala,binary_excl,SVC-word,56639,1,0.8808,0.8586,0.7181
+digikala,binary_excl,SVC-word,56639,2,0.8796,0.8571,0.715
+digikala,binary_pos_vs_rest,SVC-word,62905,0,0.8314,0.8196,0.6396
+digikala,binary_pos_vs_rest,SVC-word,62905,1,0.8333,0.8216,0.6437
+digikala,binary_pos_vs_rest,SVC-word,62905,2,0.8325,0.8207,0.6419
+deepsentipers,binary_excl,SVC-word,3057,0,0.8678,0.7076,0.4621
+deepsentipers,binary_excl,SVC-word,3057,1,0.8682,0.7066,0.4623
+deepsentipers,binary_excl,SVC-word,3057,2,0.8665,0.7014,0.4542
+deepsentipers,binary_pos_vs_rest,SVC-word,5323,0,0.7682,0.7671,0.535
+deepsentipers,binary_pos_vs_rest,SVC-word,5323,1,0.7761,0.775,0.5507
+deepsentipers,binary_pos_vs_rest,SVC-word,5323,2,0.7731,0.7721,0.5445

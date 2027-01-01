@@ -1,0 +1,15 @@
+# Normalise line endings for text files; keep binaries as-is.
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.ipynb text eol=lf
+
+*.gz binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.xls binary
+*.pt binary

@@ -1,0 +1,1701 @@
+{
+  "corpus": [
+    {
+      "domain": "SnappFood (food delivery)",
+      "n (unified rows)": 69999,
+      "n (analyzed, text-unique)": 69937,
+      "labels (unified)": "neg:34983, pos:34954",
+      "median chars": 66.0,
+      "raw duplicate texts (audit)": 0,
+      "removed duplicate rows": 62
+    },
+    {
+      "domain": "Digikala (e-commerce)",
+      "n (unified rows)": 65368,
+      "n (analyzed, text-unique)": 62905,
+      "labels (unified)": "neg:17610, neu:6266, pos:39029",
+      "median chars": 82.0,
+      "raw duplicate texts (audit)": 2279,
+      "removed duplicate rows": 2463
+    },
+    {
+      "domain": "DeepSentiPers (digital opinions)",
+      "n (unified rows)": 5560,
+      "n (analyzed, text-unique)": 5323,
+      "labels (unified)": "neg:533, neu:2266, pos:2524",
+      "median chars": 88.0,
+      "raw duplicate texts (audit)": 202,
+      "removed duplicate rows": 237
+    }
+  ],
+  "in_domain": [
+    {
+      "domain": "deepsentipers",
+      "model": "SVC-char+word",
+      "accuracy": 0.7178,
+      "acc_std": 0.0102,
+      "macro_f1": 0.62,
+      "f1_std": 0.0151,
+      "mcc": 0.5055,
+      "fit_s": 0.3,
+      "f1_0": 0.3677,
+      "f1_1": 0.7228,
+      "f1_2": 0.7694
+    },
+    {
+      "domain": "deepsentipers",
+      "model": "LogReg-char+word",
+      "accuracy": 0.7244,
+      "acc_std": 0.0116,
+      "macro_f1": 0.6162,
+      "f1_std": 0.0134,
+      "mcc": 0.5152,
+      "fit_s": 2.1733,
+      "f1_0": 0.342,
+      "f1_1": 0.7332,
+      "f1_2": 0.7733
+    },
+    {
+      "domain": "deepsentipers",
+      "model": "SVC-char",
+      "accuracy": 0.7146,
+      "acc_std": 0.0081,
+      "macro_f1": 0.6133,
+      "f1_std": 0.0149,
+      "mcc": 0.4991,
+      "fit_s": 0.2,
+      "f1_0": 0.3536,
+      "f1_1": 0.7205,
+      "f1_2": 0.7657
+    },
+    {
+      "domain": "deepsentipers",
+      "model": "SVC-word",
+      "accuracy": 0.7065,
+      "acc_std": 0.0105,
+      "macro_f1": 0.5952,
+      "f1_std": 0.0173,
+      "mcc": 0.4818,
+      "fit_s": 0.0,
+      "f1_0": 0.3163,
+      "f1_1": 0.71,
+      "f1_2": 0.7593
+    },
+    {
+      "domain": "deepsentipers",
+      "model": "NB-word",
+      "accuracy": 0.6673,
+      "acc_std": 0.0114,
+      "macro_f1": 0.4677,
+      "f1_std": 0.0098,
+      "mcc": 0.402,
+      "fit_s": 0.0,
+      "f1_0": 0.0086,
+      "f1_1": 0.6614,
+      "f1_2": 0.7331
+    },
+    {
+      "domain": "deepsentipers",
+      "model": "FastText-idf",
+      "accuracy": 0.5174,
+      "acc_std": 0.0138,
+      "macro_f1": 0.3189,
+      "f1_std": 0.0193,
+      "mcc": 0.1318,
+      "fit_s": 3.1733,
+      "f1_0": 0.0,
+      "f1_1": 0.3141,
+      "f1_2": 0.6426
+    },
+    {
+      "domain": "deepsentipers",
+      "model": "FastText-mean",
+      "accuracy": 0.5134,
+      "acc_std": 0.0137,
+      "macro_f1": 0.3086,
+      "f1_std": 0.0197,
+      "mcc": 0.1269,
+      "fit_s": 3.1733,
+      "f1_0": 0.0,
+      "f1_1": 0.2809,
+      "f1_2": 0.645
+    },
+    {
+      "domain": "digikala",
+      "model": "LogReg-char+word",
+      "accuracy": 0.7907,
+      "acc_std": 0.0026,
+      "macro_f1": 0.6166,
+      "f1_std": 0.0053,
+      "mcc": 0.5853,
+      "fit_s": 25.8867,
+      "f1_0": 0.7545,
+      "f1_1": 0.2259,
+      "f1_2": 0.8695
+    },
+    {
+      "domain": "digikala",
+      "model": "SVC-char+word",
+      "accuracy": 0.785,
+      "acc_std": 0.0018,
+      "macro_f1": 0.6073,
+      "f1_std": 0.0048,
+      "mcc": 0.5745,
+      "fit_s": 6.6867,
+      "f1_0": 0.7458,
+      "f1_1": 0.2099,
+      "f1_2": 0.8661
+    },
+    {
+      "domain": "digikala",
+      "model": "SVC-word",
+      "accuracy": 0.7906,
+      "acc_std": 0.0025,
+      "macro_f1": 0.6056,
+      "f1_std": 0.0054,
+      "mcc": 0.5834,
+      "fit_s": 1.92,
+      "f1_0": 0.7531,
+      "f1_1": 0.1945,
+      "f1_2": 0.8692
+    },
+    {
+      "domain": "digikala",
+      "model": "SVC-char",
+      "accuracy": 0.7831,
+      "acc_std": 0.0024,
+      "macro_f1": 0.5865,
+      "f1_std": 0.0051,
+      "mcc": 0.5668,
+      "fit_s": 11.96,
+      "f1_0": 0.7382,
+      "f1_1": 0.1579,
+      "f1_2": 0.8635
+    },
+    {
+      "domain": "digikala",
+      "model": "NB-word",
+      "accuracy": 0.772,
+      "acc_std": 0.0026,
+      "macro_f1": 0.5185,
+      "f1_std": 0.0025,
+      "mcc": 0.5336,
+      "fit_s": 0.0,
+      "f1_0": 0.7048,
+      "f1_1": 0.0011,
+      "f1_2": 0.8498
+    },
+    {
+      "domain": "digikala",
+      "model": "FastText-mean",
+      "accuracy": 0.759,
+      "acc_std": 0.0028,
+      "macro_f1": 0.5172,
+      "f1_std": 0.0024,
+      "mcc": 0.5084,
+      "fit_s": 43.6933,
+      "f1_0": 0.6891,
+      "f1_1": 0.0178,
+      "f1_2": 0.8447
+    },
+    {
+      "domain": "digikala",
+      "model": "FastText-idf",
+      "accuracy": 0.7604,
+      "acc_std": 0.0031,
+      "macro_f1": 0.5164,
+      "f1_std": 0.0027,
+      "mcc": 0.5119,
+      "fit_s": 43.6933,
+      "f1_0": 0.6935,
+      "f1_1": 0.0102,
+      "f1_2": 0.8454
+    },
+    {
+      "domain": "snappfood",
+      "model": "LogReg-char+word",
+      "accuracy": 0.86,
+      "acc_std": 0.0035,
+      "macro_f1": 0.8599,
+      "f1_std": 0.0035,
+      "mcc": 0.7214,
+      "fit_s": 4.5333,
+      "f1_0": 0.8642,
+      "f1_1": NaN,
+      "f1_2": 0.8556
+    },
+    {
+      "domain": "snappfood",
+      "model": "NB-word",
+      "accuracy": 0.8554,
+      "acc_std": 0.0025,
+      "macro_f1": 0.8548,
+      "f1_std": 0.0026,
+      "mcc": 0.7167,
+      "fit_s": 0.0,
+      "f1_0": 0.8642,
+      "f1_1": NaN,
+      "f1_2": 0.8454
+    },
+    {
+      "domain": "snappfood",
+      "model": "SVC-word",
+      "accuracy": 0.8535,
+      "acc_std": 0.0033,
+      "macro_f1": 0.8533,
+      "f1_std": 0.0033,
+      "mcc": 0.7083,
+      "fit_s": 0.8467,
+      "f1_0": 0.8579,
+      "f1_1": NaN,
+      "f1_2": 0.8487
+    },
+    {
+      "domain": "snappfood",
+      "model": "SVC-char",
+      "accuracy": 0.8515,
+      "acc_std": 0.0035,
+      "macro_f1": 0.8514,
+      "f1_std": 0.0035,
+      "mcc": 0.7049,
+      "fit_s": 4.3533,
+      "f1_0": 0.8567,
+      "f1_1": NaN,
+      "f1_2": 0.846
+    },
+    {
+      "domain": "snappfood",
+      "model": "SVC-char+word",
+      "accuracy": 0.8514,
+      "acc_std": 0.0029,
+      "macro_f1": 0.8513,
+      "f1_std": 0.0029,
+      "mcc": 0.7037,
+      "fit_s": 2.5733,
+      "f1_0": 0.855,
+      "f1_1": NaN,
+      "f1_2": 0.8476
+    },
+    {
+      "domain": "snappfood",
+      "model": "FastText-mean",
+      "accuracy": 0.8382,
+      "acc_std": 0.0029,
+      "macro_f1": 0.8377,
+      "f1_std": 0.003,
+      "mcc": 0.68,
+      "fit_s": 33.34,
+      "f1_0": 0.8462,
+      "f1_1": NaN,
+      "f1_2": 0.8293
+    },
+    {
+      "domain": "snappfood",
+      "model": "FastText-idf",
+      "accuracy": 0.8342,
+      "acc_std": 0.0026,
+      "macro_f1": 0.8337,
+      "f1_std": 0.0026,
+      "mcc": 0.6723,
+      "fit_s": 33.34,
+      "f1_0": 0.8427,
+      "f1_1": NaN,
+      "f1_2": 0.8247
+    }
+  ],
+  "lodo_zero_shot": [
+    {
+      "target domain": "SnappFood (food delivery)",
+      "best model (0-shot)": "SVC-word",
+      "accuracy": "0.742",
+      "macro-F1": "0.508",
+      "MCC": "0.514"
+    },
+    {
+      "target domain": "Digikala (e-commerce)",
+      "best model (0-shot)": "SVC-word",
+      "accuracy": "0.741",
+      "macro-F1": "0.546",
+      "MCC": "0.479"
+    },
+    {
+      "target domain": "DeepSentiPers (digital opinions)",
+      "best model (0-shot)": "SVC-char+word",
+      "accuracy": "0.470",
+      "macro-F1": "0.365",
+      "MCC": "0.171"
+    }
+  ],
+  "fewshot": [
+    {
+      "target": "SnappFood (food delivery)",
+      "k (per class)": 0,
+      "accuracy": "0.725±0.003",
+      "macro-F1": "0.499±0.002"
+    },
+    {
+      "target": "SnappFood (food delivery)",
+      "k (per class)": 5,
+      "accuracy": "0.733±0.007",
+      "macro-F1": "0.504±0.005"
+    },
+    {
+      "target": "SnappFood (food delivery)",
+      "k (per class)": 25,
+      "accuracy": "0.741±0.012",
+      "macro-F1": "0.508±0.009"
+    },
+    {
+      "target": "SnappFood (food delivery)",
+      "k (per class)": 100,
+      "accuracy": "0.764±0.003",
+      "macro-F1": "0.520±0.002"
+    },
+    {
+      "target": "SnappFood (food delivery)",
+      "k (per class)": 500,
+      "accuracy": "0.792±0.003",
+      "macro-F1": "0.534±0.002"
+    },
+    {
+      "target": "Digikala (e-commerce)",
+      "k (per class)": 0,
+      "accuracy": "0.734±0.004",
+      "macro-F1": "0.545±0.002"
+    },
+    {
+      "target": "Digikala (e-commerce)",
+      "k (per class)": 5,
+      "accuracy": "0.734±0.004",
+      "macro-F1": "0.545±0.003"
+    },
+    {
+      "target": "Digikala (e-commerce)",
+      "k (per class)": 25,
+      "accuracy": "0.733±0.004",
+      "macro-F1": "0.549±0.001"
+    },
+    {
+      "target": "Digikala (e-commerce)",
+      "k (per class)": 100,
+      "accuracy": "0.727±0.003",
+      "macro-F1": "0.556±0.002"
+    },
+    {
+      "target": "Digikala (e-commerce)",
+      "k (per class)": 500,
+      "accuracy": "0.709±0.003",
+      "macro-F1": "0.571±0.003"
+    },
+    {
+      "target": "DeepSentiPers (digital opinions)",
+      "k (per class)": 0,
+      "accuracy": "0.470±0.012",
+      "macro-F1": "0.365±0.013"
+    },
+    {
+      "target": "DeepSentiPers (digital opinions)",
+      "k (per class)": 5,
+      "accuracy": "0.472±0.011",
+      "macro-F1": "0.368±0.015"
+    },
+    {
+      "target": "DeepSentiPers (digital opinions)",
+      "k (per class)": 25,
+      "accuracy": "0.475±0.013",
+      "macro-F1": "0.377±0.016"
+    },
+    {
+      "target": "DeepSentiPers (digital opinions)",
+      "k (per class)": 100,
+      "accuracy": "0.488±0.015",
+      "macro-F1": "0.405±0.020"
+    },
+    {
+      "target": "DeepSentiPers (digital opinions)",
+      "k (per class)": 500,
+      "accuracy": "0.538±0.006",
+      "macro-F1": "0.472±0.009"
+    }
+  ],
+  "ablation": [
+    {
+      "config": "full (default)",
+      "macro-F1 deepsentipers-char": 0.6174,
+      "macro-F1 deepsentipers-word": 0.6014,
+      "macro-F1 digikala-char": 0.5846,
+      "macro-F1 digikala-word": 0.6052,
+      "macro-F1 snappfood-char": 0.8515,
+      "macro-F1 snappfood-word": 0.8536
+    },
+    {
+      "config": "keep-emoji",
+      "macro-F1 deepsentipers-char": 0.6174,
+      "macro-F1 deepsentipers-word": 0.6014,
+      "macro-F1 digikala-char": 0.5845,
+      "macro-F1 digikala-word": 0.6052,
+      "macro-F1 snappfood-char": 0.8515,
+      "macro-F1 snappfood-word": 0.8536
+    },
+    {
+      "config": "no-arabic-chars",
+      "macro-F1 deepsentipers-char": 0.6105,
+      "macro-F1 deepsentipers-word": 0.6002,
+      "macro-F1 digikala-char": 0.586,
+      "macro-F1 digikala-word": 0.6052,
+      "macro-F1 snappfood-char": 0.8505,
+      "macro-F1 snappfood-word": 0.8536
+    },
+    {
+      "config": "no-diacritics",
+      "macro-F1 deepsentipers-char": 0.6174,
+      "macro-F1 deepsentipers-word": 0.6014,
+      "macro-F1 digikala-char": 0.5835,
+      "macro-F1 digikala-word": 0.6035,
+      "macro-F1 snappfood-char": 0.8515,
+      "macro-F1 snappfood-word": 0.8536
+    },
+    {
+      "config": "no-digits",
+      "macro-F1 deepsentipers-char": 0.6174,
+      "macro-F1 deepsentipers-word": 0.6014,
+      "macro-F1 digikala-char": 0.5846,
+      "macro-F1 digikala-word": 0.6052,
+      "macro-F1 snappfood-char": 0.8515,
+      "macro-F1 snappfood-word": 0.8536
+    },
+    {
+      "config": "no-hazm-normaliser",
+      "macro-F1 deepsentipers-char": 0.6106,
+      "macro-F1 deepsentipers-word": 0.5917,
+      "macro-F1 digikala-char": 0.5845,
+      "macro-F1 digikala-word": 0.6053,
+      "macro-F1 snappfood-char": 0.8512,
+      "macro-F1 snappfood-word": 0.8522
+    },
+    {
+      "config": "no-repeat-collapse",
+      "macro-F1 deepsentipers-char": 0.6167,
+      "macro-F1 deepsentipers-word": 0.6013,
+      "macro-F1 digikala-char": 0.5843,
+      "macro-F1 digikala-word": 0.6026,
+      "macro-F1 snappfood-char": 0.852,
+      "macro-F1 snappfood-word": 0.8536
+    },
+    {
+      "config": "no-url-tagging",
+      "macro-F1 deepsentipers-char": 0.6174,
+      "macro-F1 deepsentipers-word": 0.6013,
+      "macro-F1 digikala-char": 0.5848,
+      "macro-F1 digikala-word": 0.6049,
+      "macro-F1 snappfood-char": 0.8515,
+      "macro-F1 snappfood-word": 0.8536
+    },
+    {
+      "config": "with-stopwords",
+      "macro-F1 deepsentipers-char": 0.6139,
+      "macro-F1 deepsentipers-word": 0.6057,
+      "macro-F1 digikala-char": 0.5758,
+      "macro-F1 digikala-word": 0.6005,
+      "macro-F1 snappfood-char": 0.8513,
+      "macro-F1 snappfood-word": 0.8522
+    }
+  ],
+  "significance": {
+    "mcnemar_rows": [
+      {
+        "experiment": "LODO-mcnemar",
+        "test": "mcnemar",
+        "model A": "NB-word",
+        "model B": "SVC-word",
+        "n": 75,
+        "n significant": 51,
+        "targets": "deepsentipers, digikala, snappfood"
+      },
+      {
+        "experiment": "LODO-mcnemar",
+        "test": "mcnemar",
+        "model A": "SVC-char",
+        "model B": "SVC-word",
+        "n": 75,
+        "n significant": 55,
+        "targets": "deepsentipers, digikala, snappfood"
+      },
+      {
+        "experiment": "LODO-mcnemar",
+        "test": "mcnemar",
+        "model A": "SVC-char+word",
+        "model B": "SVC-word",
+        "n": 75,
+        "n significant": 55,
+        "targets": "deepsentipers, digikala, snappfood"
+      },
+      {
+        "experiment": "in-domain",
+        "test": "mcnemar",
+        "model A": "LogReg-char+word",
+        "model B": "SVC-word",
+        "n": 9,
+        "n significant": 6,
+        "targets": "deepsentipers, digikala, snappfood"
+      },
+      {
+        "experiment": "in-domain",
+        "test": "mcnemar",
+        "model A": "NB-word",
+        "model B": "SVC-word",
+        "n": 9,
+        "n significant": 7,
+        "targets": "deepsentipers, digikala, snappfood"
+      },
+      {
+        "experiment": "in-domain",
+        "test": "mcnemar",
+        "model A": "SVC-char",
+        "model B": "SVC-word",
+        "n": 9,
+        "n significant": 4,
+        "targets": "deepsentipers, digikala, snappfood"
+      },
+      {
+        "experiment": "in-domain",
+        "test": "mcnemar",
+        "model A": "SVC-char+word",
+        "model B": "SVC-word",
+        "n": 9,
+        "n significant": 8,
+        "targets": "deepsentipers, digikala, snappfood"
+      }
+    ],
+    "total_tests": 309,
+    "total_significant": 186,
+    "mcnemar_total": 261,
+    "mcnemar_significant": 186,
+    "note": "Few-shot Wilcoxon rows omitted from table; see Table 7 bootstrap."
+  },
+  "bootstrap": [
+    {
+      "target": "deepsentipers",
+      "model": "SVC-char+word",
+      "shot": 5,
+      "d macro-F1": 0.0033,
+      "CI low": -0.0079,
+      "CI high": 0.017,
+      "p (bootstrap)": 0.422
+    },
+    {
+      "target": "deepsentipers",
+      "model": "SVC-char+word",
+      "shot": 25,
+      "d macro-F1": 0.0116,
+      "CI low": -0.0055,
+      "CI high": 0.0342,
+      "p (bootstrap)": 0.16
+    },
+    {
+      "target": "deepsentipers",
+      "model": "SVC-char+word",
+      "shot": 100,
+      "d macro-F1": 0.0401,
+      "CI low": 0.0079,
+      "CI high": 0.0678,
+      "p (bootstrap)": 0.003
+    },
+    {
+      "target": "deepsentipers",
+      "model": "SVC-char+word",
+      "shot": 500,
+      "d macro-F1": 0.1063,
+      "CI low": 0.0703,
+      "CI high": 0.1496,
+      "p (bootstrap)": 0.0
+    },
+    {
+      "target": "digikala",
+      "model": "SVC-char+word",
+      "shot": 5,
+      "d macro-F1": 0.0004,
+      "CI low": -0.0023,
+      "CI high": 0.0036,
+      "p (bootstrap)": 0.703
+    },
+    {
+      "target": "digikala",
+      "model": "SVC-char+word",
+      "shot": 25,
+      "d macro-F1": 0.004,
+      "CI low": -0.0017,
+      "CI high": 0.0101,
+      "p (bootstrap)": 0.143
+    },
+    {
+      "target": "digikala",
+      "model": "SVC-char+word",
+      "shot": 100,
+      "d macro-F1": 0.0113,
+      "CI low": 0.0043,
+      "CI high": 0.0187,
+      "p (bootstrap)": 0.001
+    },
+    {
+      "target": "digikala",
+      "model": "SVC-char+word",
+      "shot": 500,
+      "d macro-F1": 0.0264,
+      "CI low": 0.0144,
+      "CI high": 0.0425,
+      "p (bootstrap)": 0.0
+    },
+    {
+      "target": "snappfood",
+      "model": "SVC-char+word",
+      "shot": 5,
+      "d macro-F1": 0.0072,
+      "CI low": -0.0003,
+      "CI high": 0.0189,
+      "p (bootstrap)": 0.062
+    },
+    {
+      "target": "snappfood",
+      "model": "SVC-char+word",
+      "shot": 25,
+      "d macro-F1": 0.0128,
+      "CI low": -0.0102,
+      "CI high": 0.0259,
+      "p (bootstrap)": 1.0
+    },
+    {
+      "target": "snappfood",
+      "model": "SVC-char+word",
+      "shot": 100,
+      "d macro-F1": 0.0318,
+      "CI low": 0.0227,
+      "CI high": 0.0404,
+      "p (bootstrap)": 0.0
+    },
+    {
+      "target": "snappfood",
+      "model": "SVC-char+word",
+      "shot": 500,
+      "d macro-F1": 0.0529,
+      "CI low": 0.0452,
+      "CI high": 0.0599,
+      "p (bootstrap)": 0.0
+    },
+    {
+      "target": "snappfood",
+      "model": "SVC-word",
+      "shot": 5,
+      "d macro-F1": 0.0063,
+      "CI low": 0.0009,
+      "CI high": 0.0145,
+      "p (bootstrap)": 0.002
+    },
+    {
+      "target": "snappfood",
+      "model": "SVC-word",
+      "shot": 25,
+      "d macro-F1": 0.0097,
+      "CI low": -0.0024,
+      "CI high": 0.0213,
+      "p (bootstrap)": 0.393
+    },
+    {
+      "target": "snappfood",
+      "model": "SVC-word",
+      "shot": 100,
+      "d macro-F1": 0.0275,
+      "CI low": 0.018,
+      "CI high": 0.0365,
+      "p (bootstrap)": 0.0
+    },
+    {
+      "target": "snappfood",
+      "model": "SVC-word",
+      "shot": 500,
+      "d macro-F1": 0.0469,
+      "CI low": 0.0397,
+      "CI high": 0.0542,
+      "p (bootstrap)": 0.0
+    }
+  ],
+  "interpretation": {
+    "deepsentipers": {
+      "domain": "deepsentipers",
+      "n_train": 4258,
+      "n_test": 1065,
+      "top_tokens": {
+        "negative": [
+          [
+            "متاسفانه",
+            3.134866997942335
+          ],
+          [
+            "ندارد",
+            1.961283737698975
+          ],
+          [
+            "بی کیفیت",
+            1.6716695959577192
+          ],
+          [
+            "نمیخوره",
+            1.6310440857418258
+          ],
+          [
+            "پایین",
+            1.6230841799138194
+          ],
+          [
+            "پایینه",
+            1.6004934112408489
+          ],
+          [
+            "مقداری",
+            1.5814398276907295
+          ],
+          [
+            "ضعف",
+            1.5602764184166724
+          ],
+          [
+            "نیست",
+            1.5107839691599603
+          ],
+          [
+            "نداشتن",
+            1.4503503193804563
+          ],
+          [
+            "نداره",
+            1.4279858687358495
+          ],
+          [
+            "ضعیف",
+            1.3903795139402897
+          ],
+          [
+            "نمی",
+            1.3771384404858207
+          ],
+          [
+            "اشتباه",
+            1.3763518983539684
+          ],
+          [
+            "زیاد",
+            1.361316569746758
+          ],
+          [
+            "نامناسب",
+            1.3299585835329317
+          ],
+          [
+            "عیب",
+            1.321974053164991
+          ],
+          [
+            "نسبتا",
+            1.3040736361693723
+          ],
+          [
+            "سخته",
+            1.2955253822416548
+          ],
+          [
+            "البته یه",
+            1.2863180021930452
+          ]
+        ],
+        "neutral": [
+          [
+            "ایا",
+            1.7597675209327284
+          ],
+          [
+            "۱",
+            1.427839504394422
+          ],
+          [
+            "x و",
+            1.3174280042218443
+          ],
+          [
+            "دارد",
+            1.2926664227184965
+          ],
+          [
+            "باشند",
+            1.2868666586829984
+          ],
+          [
+            "تغییر",
+            1.1973164998142491
+          ],
+          [
+            "نیست که",
+            1.1783662623922944
+          ],
+          [
+            "و خیلی",
+            1.132503650986055
+          ],
+          [
+            "مک",
+            1.1073297864309581
+          ],
+          [
+            "مخصوص",
+            1.1019397239763304
+          ],
+          [
+            "padfone",
+            1.0986748676694433
+          ],
+          [
+            "حداکثر",
+            1.090351472033236
+          ],
+          [
+            "وقت",
+            1.0863828532396562
+          ],
+          [
+            "گوشی شک",
+            1.0839113334911563
+          ],
+          [
+            "رقابت",
+            1.0810008772463113
+          ],
+          [
+            "تفاوت",
+            1.053474622986324
+          ],
+          [
+            "نقد",
+            1.0454155042964433
+          ],
+          [
+            "بد",
+            1.0325970526119872
+          ],
+          [
+            "شاید",
+            1.0291945157357874
+          ],
+          [
+            "۲۰۰",
+            1.028934332080877
+          ]
+        ],
+        "positive": [
+          [
+            "بسیار",
+            3.7672036683632344
+          ],
+          [
+            "عالیه",
+            3.2310819223618163
+          ],
+          [
+            "عالی",
+            3.0307382406381436
+          ],
+          [
+            "بهترین",
+            2.7471705063970817
+          ],
+          [
+            "خوبی",
+            2.4581367263629286
+          ],
+          [
+            "واقعا",
+            2.261629333932408
+          ],
+          [
+            "فوق",
+            2.2110875594791928
+          ],
+          [
+            "خوب",
+            2.0459216268410567
+          ],
+          [
+            "زیبا",
+            1.882442882808417
+          ],
+          [
+            "مناسب",
+            1.8823562723924068
+          ],
+          [
+            "سریع",
+            1.823730212685346
+          ],
+          [
+            "لذت",
+            1.8101237259829155
+          ],
+          [
+            "حرف نداره",
+            1.7629409341781677
+          ],
+          [
+            "کاملا",
+            1.7144376337404659
+          ],
+          [
+            "خوبیه",
+            1.6236223214847543
+          ],
+          [
+            "راحت",
+            1.5702693242278598
+          ],
+          [
+            "راحتی",
+            1.560171865460647
+          ],
+          [
+            "خوبه",
+            1.53515651373424
+          ],
+          [
+            "راضیم",
+            1.5259401488850008
+          ],
+          [
+            "فوق العاده",
+            1.5171824649214942
+          ]
+        ]
+      },
+      "occlusion": {
+        "negation": {
+          "n_affected": 263,
+          "changed_predictions": 22,
+          "acc_before": 0.6273764258555133,
+          "acc_after": 0.6197718631178707
+        },
+        "intensifier": {
+          "n_affected": 312,
+          "changed_predictions": 54,
+          "acc_before": 0.75,
+          "acc_after": 0.6730769230769231
+        },
+        "emoji": {
+          "n_affected": 0
+        }
+      },
+      "negation": {
+        "n_negated": 263,
+        "acc_negated": 0.6273764258555133,
+        "acc_other": 0.7418952618453866,
+        "f1_negated": 0.5733602289406575,
+        "f1_other": 0.5769467092047736
+      }
+    },
+    "snappfood": {
+      "domain": "snappfood",
+      "n_train": 55949,
+      "n_test": 13988,
+      "top_tokens": {
+        "negative": [
+          [
+            "افتضاح",
+            2.8798172505136606
+          ],
+          [
+            "بدترین",
+            2.7368213846316394
+          ],
+          [
+            "اصلا",
+            2.4045698660051773
+          ],
+          [
+            "متاسفم",
+            2.362738986909756
+          ],
+          [
+            "ساعت",
+            2.3177208419958477
+          ],
+          [
+            "پایین",
+            2.2599590674682304
+          ],
+          [
+            "بد",
+            2.2112694145190983
+          ],
+          [
+            "بی کیفیت",
+            2.1329671502483682
+          ],
+          [
+            "سوخته",
+            2.121326690763809
+          ],
+          [
+            "نپخته",
+            2.099258469357054
+          ],
+          [
+            "طعم نبود",
+            2.069159142289217
+          ],
+          [
+            "شد خوب",
+            2.0530328173737105
+          ],
+          [
+            "خوب نبود",
+            2.0249926735658628
+          ],
+          [
+            "خوشمزه نبود",
+            2.005870044680988
+          ],
+          [
+            "بدمزه",
+            1.9943953784910144
+          ],
+          [
+            "سرد",
+            1.9269135471332275
+          ],
+          [
+            "العاده شور",
+            1.9098910578170818
+          ],
+          [
+            "کهنه",
+            1.8625302236674575
+          ],
+          [
+            "راضی نبودم",
+            1.8308599082555543
+          ],
+          [
+            "فقط یکی",
+            1.8200116631018053
+          ]
+        ],
+        "neutral": [
+          [
+            "عالی",
+            6.037574008867553
+          ],
+          [
+            "عالیه",
+            3.8273485460757826
+          ],
+          [
+            "خوب",
+            3.658528421062821
+          ],
+          [
+            "بد نبود",
+            3.1746701185319055
+          ],
+          [
+            "ممنون",
+            3.100283537044278
+          ],
+          [
+            "خوشمزه",
+            3.0951226036406116
+          ],
+          [
+            "ممنونم",
+            2.8360522457623962
+          ],
+          [
+            "بهترین",
+            2.7878303024491515
+          ],
+          [
+            "العاده بود",
+            2.778831498605381
+          ],
+          [
+            "سریع",
+            2.634366784793601
+          ],
+          [
+            "کمی",
+            2.567496673010161
+          ],
+          [
+            "مرسی",
+            2.4835678370312726
+          ],
+          [
+            "لذیذ",
+            2.3336177941899825
+          ],
+          [
+            "راضیم",
+            2.2754348293335336
+          ],
+          [
+            "خوشمزس",
+            2.2284480452598943
+          ],
+          [
+            "قبول بود",
+            2.151640922452928
+          ],
+          [
+            "خوشمزه بود",
+            2.146686908256913
+          ],
+          [
+            "خوبه",
+            2.019206593954858
+          ],
+          [
+            "بد هم",
+            2.005789184701976
+          ],
+          [
+            "خوش",
+            1.9782508594670272
+          ]
+        ]
+      },
+      "occlusion": {
+        "negation": {
+          "n_affected": 1159,
+          "changed_predictions": 101,
+          "acc_before": 0.8274374460742019,
+          "acc_after": 0.8058671268334772
+        },
+        "intensifier": {
+          "n_affected": 1428,
+          "changed_predictions": 57,
+          "acc_before": 0.8886554621848739,
+          "acc_after": 0.876750700280112
+        },
+        "emoji": {
+          "n_affected": 0
+        }
+      },
+      "negation": {
+        "n_negated": 5264,
+        "acc_negated": 0.8303571428571429,
+        "acc_other": 0.8663457129756992,
+        "f1_negated": 0.8155167723959286,
+        "f1_other": 0.8641864923386118
+      }
+    },
+    "digikala": {
+      "domain": "digikala",
+      "n_train": 50324,
+      "n_test": 12581,
+      "top_tokens": {
+        "negative": [
+          [
+            "متاسفانه",
+            3.467621773239767
+          ],
+          [
+            "افتضاحه",
+            2.8754687176637588
+          ],
+          [
+            "نیست",
+            2.731395355152017
+          ],
+          [
+            "راضی نیستم",
+            2.622242310403704
+          ],
+          [
+            "بدترین",
+            2.4671226451083648
+          ],
+          [
+            "اصلا",
+            2.368786121206717
+          ],
+          [
+            "نخرید",
+            2.349299493742094
+          ],
+          [
+            "نداره",
+            2.2613583513429973
+          ],
+          [
+            "خوبی نداره",
+            2.220693243598638
+          ],
+          [
+            "ندارد",
+            2.2094120800553076
+          ],
+          [
+            "پشیمونم",
+            2.1701057686627885
+          ],
+          [
+            "متاسفم",
+            2.169494884473872
+          ],
+          [
+            "ضعیف",
+            2.1467587200785543
+          ],
+          [
+            "خیلی نازکه",
+            2.0485906638884335
+          ],
+          [
+            "داره نه",
+            1.98637284663172
+          ],
+          [
+            "افتضاح",
+            1.9367607518162666
+          ],
+          [
+            "خریدم ولی",
+            1.9051979258825777
+          ],
+          [
+            "خرید نداره",
+            1.8555470634032127
+          ],
+          [
+            "جالب نیست",
+            1.825774933753968
+          ],
+          [
+            "شکست",
+            1.823805160225891
+          ]
+        ],
+        "neutral": [
+          [
+            "ولی",
+            2.5412843468750994
+          ],
+          [
+            "اما",
+            2.1117364402169345
+          ],
+          [
+            "ورنگ",
+            1.634932785238212
+          ],
+          [
+            "یه بوی",
+            1.5888488819500455
+          ],
+          [
+            "خاموش و",
+            1.5789638984006829
+          ],
+          [
+            "ای از",
+            1.5617065226308895
+          ],
+          [
+            "دوستان دقت",
+            1.5345389574413042
+          ],
+          [
+            "کلا این",
+            1.5288392892241343
+          ],
+          [
+            "بود بسیار",
+            1.493723222377138
+          ],
+          [
+            "ببخشید",
+            1.4518091513713376
+          ],
+          [
+            "قیمت فقط",
+            1.4082540015656362
+          ],
+          [
+            "خوبه ولی",
+            1.406664091308963
+          ],
+          [
+            "خرید ممنون",
+            1.402794028661775
+          ],
+          [
+            "راحتی نیست",
+            1.4002307355877555
+          ],
+          [
+            "خوب بخرید",
+            1.3885245645332474
+          ],
+          [
+            "فقط",
+            1.3827486572948855
+          ],
+          [
+            "بخرید تا",
+            1.381545236330921
+          ],
+          [
+            "متوسطه",
+            1.38075332709071
+          ],
+          [
+            "است البته",
+            1.374443691442231
+          ],
+          [
+            "بهترین دوچرخه",
+            1.3727805485753979
+          ]
+        ],
+        "positive": [
+          [
+            "عالیه",
+            5.604869479880044
+          ],
+          [
+            "عالی",
+            3.823073997673888
+          ],
+          [
+            "خوبیه",
+            3.403675402081501
+          ],
+          [
+            "راضیم",
+            3.3565652194657827
+          ],
+          [
+            "بهترین",
+            3.1851392045735967
+          ],
+          [
+            "خوبه",
+            2.4890464563660886
+          ],
+          [
+            "زیباست",
+            2.2935198502731398
+          ],
+          [
+            "مشکلی",
+            2.1248675378619315
+          ],
+          [
+            "زیبا",
+            1.9988521641304708
+          ],
+          [
+            "راحت",
+            1.975220397780463
+          ],
+          [
+            "با کیفیته",
+            1.79807044969397
+          ],
+          [
+            "بد نیست",
+            1.7820229839332065
+          ],
+          [
+            "قشنگیه",
+            1.7489818466626872
+          ],
+          [
+            "راضی",
+            1.7478584868395168
+          ],
+          [
+            "شک",
+            1.6911112007940865
+          ],
+          [
+            "خوش",
+            1.653402412591021
+          ],
+          [
+            "نخرید دوستان",
+            1.645911272515001
+          ],
+          [
+            "خوبی",
+            1.6378256898599641
+          ],
+          [
+            "راحته",
+            1.6047896850159302
+          ],
+          [
+            "خیلی خوبه",
+            1.5991280772739558
+          ]
+        ]
+      },
+      "occlusion": {
+        "negation": {
+          "n_affected": 1278,
+          "changed_predictions": 191,
+          "acc_before": 0.730829420970266,
+          "acc_after": 0.6807511737089202
+        },
+        "intensifier": {
+          "n_affected": 1546,
+          "changed_predictions": 56,
+          "acc_before": 0.8395860284605433,
+          "acc_after": 0.8298835705045278
+        },
+        "emoji": {
+          "n_affected": 0
+        }
+      },
+      "negation": {
+        "n_negated": 5384,
+        "acc_negated": 0.7243684992570579,
+        "acc_other": 0.842434347644852,
+        "f1_negated": 0.5751860693058971,
+        "f1_other": 0.6160729470643757
+      }
+    }
+  },
+  "transformer": [
+    {
+      "domain": "Digikala (e-commerce)",
+      "model": "albert-fa-base-v2",
+      "n_train": 5400,
+      "n_val": 600,
+      "n_test": 3000,
+      "max_len": 48,
+      "epochs": 2,
+      "accuracy": 0.7117,
+      "macro-F1": 0.574,
+      "mcc": 0.4862,
+      "fit_s": 2355.1,
+      "seed": 42
+    },
+    {
+      "domain": "SnappFood (food delivery)",
+      "model": "albert-fa-base-v2",
+      "n_train": 5400,
+      "n_val": 600,
+      "n_test": 3000,
+      "max_len": 48,
+      "epochs": 2,
+      "accuracy": 0.8543,
+      "macro-F1": 0.8539,
+      "mcc": 0.7119,
+      "fit_s": 2833.8,
+      "seed": 42
+    },
+    {
+      "domain": "DeepSentiPers (digital opinions)",
+      "model": "albert-fa-base-v2",
+      "n_train": 3832,
+      "n_val": 426,
+      "n_test": 1065,
+      "max_len": 48,
+      "epochs": 2,
+      "accuracy": 0.7239,
+      "macro-F1": 0.6734,
+      "mcc": 0.5472,
+      "fit_s": 1826.2,
+      "seed": 42
+    }
+  ],
+  "label_granularity": [
+    {
+      "task": "5-class",
+      "features": "word",
+      "n": 5323,
+      "accuracy": 0.6205,
+      "acc_std": 0.0092,
+      "macro-F1": 0.4722,
+      "f1_std": 0.0331,
+      "mcc": 0.4365
+    },
+    {
+      "task": "5-class",
+      "features": "char",
+      "n": 5323,
+      "accuracy": 0.6271,
+      "acc_std": 0.0081,
+      "macro-F1": 0.4767,
+      "f1_std": 0.0274,
+      "mcc": 0.4473
+    },
+    {
+      "task": "3-class",
+      "features": "word",
+      "n": 5323,
+      "accuracy": 0.7058,
+      "acc_std": 0.0149,
+      "macro-F1": 0.6031,
+      "f1_std": 0.0213,
+      "mcc": 0.481
+    },
+    {
+      "task": "3-class",
+      "features": "char",
+      "n": 5323,
+      "accuracy": 0.7131,
+      "acc_std": 0.0121,
+      "macro-F1": 0.6093,
+      "f1_std": 0.0187,
+      "mcc": 0.4962
+    },
+    {
+      "task": "2-class",
+      "features": "word",
+      "n": 3057,
+      "accuracy": 0.8678,
+      "acc_std": 0.0044,
+      "macro-F1": 0.7076,
+      "f1_std": 0.008,
+      "mcc": 0.4621
+    },
+    {
+      "task": "2-class",
+      "features": "char",
+      "n": 3057,
+      "accuracy": 0.8698,
+      "acc_std": 0.0081,
+      "macro-F1": 0.7313,
+      "f1_std": 0.0114,
+      "mcc": 0.4874
+    }
+  ],
+  "source_contribution": [
+    {
+      "target": "digikala",
+      "source": "snappfood",
+      "features": "word",
+      "n_source": 69847,
+      "n_test": 62905,
+      "accuracy": 0.7267,
+      "macro-F1": 0.491,
+      "mcc": 0.4534
+    },
+    {
+      "target": "digikala",
+      "source": "snappfood",
+      "features": "char",
+      "n_source": 69847,
+      "n_test": 62905,
+      "accuracy": 0.7099,
+      "macro-F1": 0.4778,
+      "mcc": 0.4196
+    },
+    {
+      "target": "digikala",
+      "source": "deepsentipers",
+      "features": "word",
+      "n_source": 5264,
+      "n_test": 62905,
+      "accuracy": 0.6496,
+      "macro-F1": 0.5031,
+      "mcc": 0.3535
+    },
+    {
+      "target": "digikala",
+      "source": "deepsentipers",
+      "features": "char",
+      "n_source": 5264,
+      "n_test": 62905,
+      "accuracy": 0.6489,
+      "macro-F1": 0.4954,
+      "mcc": 0.3374
+    },
+    {
+      "target": "snappfood",
+      "source": "digikala",
+      "features": "word",
+      "n_source": 62792,
+      "n_test": 69891,
+      "accuracy": 0.7543,
+      "macro-F1": 0.7683,
+      "mcc": 0.5292
+    },
+    {
+      "target": "snappfood",
+      "source": "digikala",
+      "features": "char",
+      "n_source": 62792,
+      "n_test": 69891,
+      "accuracy": 0.7289,
+      "macro-F1": 0.7407,
+      "mcc": 0.4807
+    },
+    {
+      "target": "snappfood",
+      "source": "deepsentipers",
+      "features": "word",
+      "n_source": 5292,
+      "n_test": 69891,
+      "accuracy": 0.4824,
+      "macro-F1": 0.5272,
+      "mcc": 0.2333
+    },
+    {
+      "target": "snappfood",
+      "source": "deepsentipers",
+      "features": "char",
+      "n_source": 5292,
+      "n_test": 69891,
+      "accuracy": 0.4887,
+      "macro-F1": 0.5401,
+      "mcc": 0.2345
+    },
+    {
+      "target": "deepsentipers",
+      "source": "digikala",
+      "features": "word",
+      "n_source": 62833,
+      "n_test": 5292,
+      "accuracy": 0.5178,
+      "macro-F1": 0.4238,
+      "mcc": 0.2376
+    },
+    {
+      "target": "deepsentipers",
+      "source": "digikala",
+      "features": "char",
+      "n_source": 62833,
+      "n_test": 5292,
+      "accuracy": 0.4994,
+      "macro-F1": 0.4004,
+      "mcc": 0.2145
+    },
+    {
+      "target": "deepsentipers",
+      "source": "snappfood",
+      "features": "word",
+      "n_source": 69891,
+      "n_test": 5292,
+      "accuracy": 0.366,
+      "macro-F1": 0.2718,
+      "mcc": 0.1178
+    },
+    {
+      "target": "deepsentipers",
+      "source": "snappfood",
+      "features": "char",
+      "n_source": 69891,
+      "n_test": 5292,
+      "accuracy": 0.3777,
+      "macro-F1": 0.2731,
+      "mcc": 0.1045
+    }
+  ]
+}

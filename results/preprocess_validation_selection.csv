@@ -1,0 +1,10 @@
+selected,config,mean,std,test_mean,char,word
+True,no-repeat-collapse,0.6098,0.0153,0.6228,0.6197,0.5999
+False,no-url-tagging,0.6087,0.015,0.6233,0.6197,0.5978
+False,full (default),0.6086,0.0149,0.6233,0.6195,0.5978
+False,keep-emoji,0.6086,0.0149,0.6233,0.6195,0.5978
+False,no-diacritics,0.6086,0.0149,0.6233,0.6195,0.5978
+False,no-digits,0.6086,0.0149,0.6233,0.6195,0.5978
+False,with-stopwords,0.6068,0.0122,0.6208,0.6134,0.6003
+False,no-arabic-chars,0.6058,0.0176,0.6218,0.616,0.5957
+False,no-hazm-normaliser,0.6034,0.0148,0.6185,0.6099,0.5969

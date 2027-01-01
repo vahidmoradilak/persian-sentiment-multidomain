@@ -1,0 +1,102 @@
+{
+  "model_by_target": {
+    "snappfood": "SVC-char+word",
+    "digikala": "SVC-char+word",
+    "deepsentipers": "SVC-word"
+  },
+  "seed": 42,
+  "repeats": 5,
+  "n_boot": 2000,
+  "sources": {
+    "snappfood": [
+      "digikala",
+      "deepsentipers"
+    ],
+    "digikala": [
+      "snappfood",
+      "deepsentipers"
+    ],
+    "deepsentipers": [
+      "snappfood",
+      "digikala"
+    ]
+  },
+  "design": "same model/features/splits/cleaning as run_lodo; size-matched multi is source-proportional subsample",
+  "source_summary": {
+    "snappfood": {
+      "target_n": 69891,
+      "target_class_counts": {
+        "0": 34971,
+        "2": 34920
+      },
+      "sources": {
+        "digikala": {
+          "n": 62854,
+          "class_counts": {
+            "0": 17597,
+            "1": 6264,
+            "2": 38993
+          }
+        },
+        "deepsentipers": {
+          "n": 5292,
+          "class_counts": {
+            "0": 531,
+            "1": 2261,
+            "2": 2500
+          }
+        }
+      }
+    },
+    "digikala": {
+      "target_n": 62905,
+      "target_class_counts": {
+        "0": 17610,
+        "1": 6266,
+        "2": 39029
+      },
+      "sources": {
+        "snappfood": {
+          "n": 69847,
+          "class_counts": {
+            "0": 34960,
+            "2": 34887
+          }
+        },
+        "deepsentipers": {
+          "n": 5264,
+          "class_counts": {
+            "0": 531,
+            "1": 2258,
+            "2": 2475
+          }
+        }
+      }
+    },
+    "deepsentipers": {
+      "target_n": 5292,
+      "target_class_counts": {
+        "0": 531,
+        "1": 2261,
+        "2": 2500
+      },
+      "sources": {
+        "snappfood": {
+          "n": 69891,
+          "class_counts": {
+            "0": 34971,
+            "2": 34920
+          }
+        },
+        "digikala": {
+          "n": 62872,
+          "class_counts": {
+            "0": 17609,
+            "1": 6265,
+            "2": 38998
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Persian Sentiment Analysis across Heterogeneous Domains
 
+[![DOI](https://zenodo.org/badge/github/1520461457.svg)](https://doi.org/10.5281/zenodo.25872421)
+
 **Label-space harmonisation and multi-domain evaluation in Persian sentiment analysis: an empirical framework with leakage control, cross-domain transfer and a few-shot curve**
 
 [Vahid Moradi](mailto:moradilak@ihu.ac.ir) · [Mohammad Ali Javadzadeh](mailto:javadzade@ihu.ac.ir) · [Ali Zhaleh Karimi](mailto:azhkarimi@ihu.ac.ir)  
